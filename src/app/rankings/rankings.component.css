@@ -1,0 +1,56 @@
+/* Rankings Component Styles */
+.rankings-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.rankings-table th {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.rankings-table tbody tr:hover {
+  transform: scale(1.01);
+  transition: transform 0.2s ease;
+}
+
+.sort-button {
+  transition: all 0.2s ease;
+}
+
+.sort-button:hover {
+  transform: translateY(-1px);
+}
+
+.medal {
+  animation: bounce 0.6s ease-in-out;
+}
+
+@keyframes bounce {
+  0%, 20%, 50%, 80%, 100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+
+.trend-icon {
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.1);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
